@@ -1,5 +1,5 @@
-// lib/dips.scad: finger dips, to get a finger under a stack or a lid.
-// Use with:  use <lib/dips.scad>   (or include <lib/all.scad>)
+// dips.scad: finger dips, to get a finger under a stack or a lid.
+// Use with:  use <scad-insert-lib/dips.scad>   (or include <scad-insert-lib/all.scad>)
 
 // U-shaped dip profile, in 2D, with rounded fillets where it meets the top
 // edge. The 2D x axis runs across the dip and the 2D y axis is height.

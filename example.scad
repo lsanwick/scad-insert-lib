@@ -1,4 +1,4 @@
-// lib/example.scad: a short tour of the library. Open it in OpenSCAD, or
+// example.scad: a short tour of the library. Open it in OpenSCAD, or
 // render it:
 //   openscad -o images/example.png --render --viewall --autocenter example.scad
 

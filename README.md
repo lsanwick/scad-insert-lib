@@ -8,31 +8,29 @@ The helpers came from the [Nusfjord Big Box insert](https://github.com/lsanwick/
 
 `example.scad` builds the three parts in the picture. Start there.
 
-## Add the library to a project
+## Install
 
-Add the library as a Git submodule in a folder named `lib`. Run this command in the root of your project:
-
-```bash
-git submodule add https://github.com/lsanwick/scad-insert-lib.git lib
-```
-
-If you clone a project that already uses the library, get the submodule too:
+OpenSCAD looks for libraries in its library folder. Clone the repository into that folder:
 
 ```bash
-git clone --recurse-submodules <project URL>
+git clone https://github.com/lsanwick/scad-insert-lib.git ~/Documents/OpenSCAD/libraries/scad-insert-lib
 ```
 
-If you do not use Git, copy the `.scad` files into a `lib` folder next to your models.
+The folder is `~/Documents/OpenSCAD/libraries` on macOS, `~/.local/share/OpenSCAD/libraries` on Linux, and `Documents\OpenSCAD\libraries` on Windows. In OpenSCAD, the menu command File > Show Library Folder opens it.
+
+To keep the repository somewhere else, link it into the library folder. You can also add its parent folder to the `OPENSCADPATH` environment variable.
+
+To get new versions, run `git pull` in the repository.
 
 ## Use the library
 
 Add this line at the top of your model:
 
 ```openscad
-include <lib/all.scad>
+include <scad-insert-lib/all.scad>
 ```
 
-The library files hold only modules and functions. The include adds no geometry and sets none of your variables. To load one file only, use `use <lib/cavity.scad>` (for example).
+The library files hold only modules and functions. The include adds no geometry and sets none of your variables. To load one file only, use `use <scad-insert-lib/cavity.scad>` (for example).
 
 The helpers take their facet count from `$fn`. Set `$fn` in your model, for example `$fn = 48;`.
 

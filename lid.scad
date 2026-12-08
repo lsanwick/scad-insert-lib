@@ -1,6 +1,6 @@
-// lib/lid.scad: lid helpers. A honeycomb pattern, snap ridges, and turning
+// lid.scad: lid helpers. A honeycomb pattern, snap ridges, and turning
 // a part over for printing.
-// Use with:  use <lib/lid.scad>   (or include <lib/all.scad>)
+// Use with:  use <scad-insert-lib/lid.scad>   (or include <scad-insert-lib/all.scad>)
 
 // Centers of a honeycomb of holes, after the patterned lids of the
 // Boardgame Insert Toolkit. Only whole holes are kept: each one lies inside

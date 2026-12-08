@@ -1,5 +1,5 @@
-// lib/cavity.scad: cutters for pockets, slots and scooped bowls.
-// Use with:  use <lib/cavity.scad>   (or include <lib/all.scad>)
+// cavity.scad: cutters for pockets, slots and scooped bowls.
+// Use with:  use <scad-insert-lib/cavity.scad>   (or include <scad-insert-lib/all.scad>)
 //
 // Each cutter has its lower left corner at the origin and its floor at
 // z = 0, and reaches `extra` above size[2], so it cuts cleanly through the

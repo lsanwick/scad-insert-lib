@@ -1,5 +1,5 @@
-// lib/shapes.scad: rounded outlines and boxes.
-// Use with:  use <lib/shapes.scad>   (or include <lib/all.scad>)
+// shapes.scad: rounded outlines and boxes.
+// Use with:  use <scad-insert-lib/shapes.scad>   (or include <scad-insert-lib/all.scad>)
 //
 // All outlines are hulls of circles, not offset(). offset() picks its facet
 // count from the radius, so two outlines at different insets would not

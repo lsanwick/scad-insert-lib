@@ -1,5 +1,5 @@
-// lib/nest.scad: a nesting profile for pieces that stack on each other.
-// Use with:  use <lib/nest.scad>   (or include <lib/all.scad>)
+// nest.scad: a nesting profile for pieces that stack on each other.
+// Use with:  use <scad-insert-lib/nest.scad>   (or include <scad-insert-lib/all.scad>)
 //
 // Give every stacking piece nest_body() as its outer body, and cut
 // nest_recess() into its top. Then any of them stacks on any other of the

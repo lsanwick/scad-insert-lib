@@ -1,6 +1,6 @@
-// lib/relief.scad: raised, engraved and inlaid shapes, from text, SVG
+// relief.scad: raised, engraved and inlaid shapes, from text, SVG
 // files or any 2D children.
-// Use with:  use <lib/relief.scad>   (or include <lib/all.scad>)
+// Use with:  use <scad-insert-lib/relief.scad>   (or include <scad-insert-lib/all.scad>)
 //
 // Each module takes its 2D shape as children, so you can pass text(),
 // import("file.svg") or your own 2D shapes. Import SVG files from your own

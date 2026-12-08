@@ -1,9 +1,9 @@
-// lib/tray.scad: a complete scooped tray in one call.
-// Use with:  use <lib/tray.scad>   (or include <lib/all.scad>)
+// tray.scad: a complete scooped tray in one call.
+// Use with:  use <scad-insert-lib/tray.scad>   (or include <scad-insert-lib/all.scad>)
 //
 // A box with rounded corners, split into a grid of compartments. Each
 // compartment is a scooped bowl, so pieces slide out from any side.
-// Optional: the nesting foot and pocket of lib/nest.scad, so trays of the
+// Optional: the nesting foot and pocket of nest.scad, so trays of the
 // same footprint stack on each other, and one raised icon (or any other
 // child) on the floor of each compartment.
 //
