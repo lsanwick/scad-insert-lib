@@ -1,10 +1,28 @@
-# Insert helper library
+# scad-insert-lib
 
-This folder holds OpenSCAD helpers for 3D-printed board game inserts. Every part of the Nusfjord insert uses them. Each helper does one job: a rounded outline, a scooped pocket, a finger dip, a raised icon, a lid pattern or a nesting foot. `scoop_tray()` puts them together into a complete tray in one call.
+OpenSCAD helpers for 3D-printed board game inserts. Each helper does one job: a rounded outline, a scooped pocket, a finger dip, a raised icon, a lid pattern or a nesting foot. `scoop_tray()` puts them together into a complete tray in one call.
 
-![Example parts](../preview/lib_example.png)
+The helpers came from the [Nusfjord Big Box insert](https://github.com/lsanwick/nusfjord-big-box), and every part of that insert uses them.
+
+![Example parts](images/example.png)
 
 `example.scad` builds the three parts in the picture. Start there.
+
+## Add the library to a project
+
+Add the library as a Git submodule in a folder named `lib`. Run this command in the root of your project:
+
+```bash
+git submodule add https://github.com/lsanwick/scad-insert-lib.git lib
+```
+
+If you clone a project that already uses the library, get the submodule too:
+
+```bash
+git clone --recurse-submodules <project URL>
+```
+
+If you do not use Git, copy the `.scad` files into a `lib` folder next to your models.
 
 ## Use the library
 
@@ -102,4 +120,12 @@ scoop_tray([48, 216, 27.4], rows = [0.35, 0.29, 0.16, 0.20], nest = true) {
 
 ## Check a change
 
-`tools/compare_stl.py old.stl new.stl` measures how much two STL files differ. Run it before and after you change a helper, to make sure that no part changed by accident. `tools/check_manifold.py file.stl` reports edges that a slicer must repair.
+The `tools` folder holds two Python scripts. They need Python 3 and no other packages.
+
+`tools/compare_stl.py old.stl new.stl` measures how much two STL files differ. It uses OpenSCAD to subtract each file from the other. Run it before and after you change a helper, to make sure that no part changed by accident. If OpenSCAD is not in the macOS Applications folder, set the `OPENSCAD` environment variable to its path.
+
+`tools/check_manifold.py file.stl` reports edges that a slicer must repair.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
